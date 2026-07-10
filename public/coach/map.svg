@@ -1,0 +1,14 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Stylized map to Grove Performance Courts</title>
+  <desc id="desc">Abstract dark-green map with tennis court lines and a highlighted route marker.</desc>
+  <rect width="1200" height="760" fill="#0A1410"/>
+  <path d="M0 162H1200M0 392H1200M0 620H1200M168 0V760M438 0V760M760 0V760M1032 0V760" stroke="#F5F3EE" stroke-opacity=".08" stroke-width="2"/>
+  <path d="M100 598C266 482 372 470 514 496C704 531 762 426 892 348C1006 280 1094 276 1182 302" stroke="#D4FF3F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M100 598C266 482 372 470 514 496C704 531 762 426 892 348C1006 280 1094 276 1182 302" stroke="#0A1410" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"/>
+  <rect x="438" y="166" width="326" height="214" rx="8" stroke="#FAFAF7" stroke-opacity=".42" stroke-width="4"/>
+  <path d="M601 166V380M438 273H764M509 166V380M693 166V380" stroke="#FAFAF7" stroke-opacity=".32" stroke-width="3"/>
+  <circle cx="892" cy="348" r="36" fill="#D4FF3F"/>
+  <circle cx="892" cy="348" r="14" fill="#0A1410"/>
+  <text x="62" y="100" fill="#FAFAF7" fill-opacity=".72" font-family="Arial, sans-serif" font-size="34" letter-spacing="4">GROVE PERFORMANCE COURTS</text>
+  <text x="62" y="650" fill="#FAFAF7" fill-opacity=".5" font-family="Arial, sans-serif" font-size="24">2840 S Bayshore Dr, Miami, FL</text>
+</svg>
